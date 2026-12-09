@@ -1,0 +1,24 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.spec
+
+# Modelos faciales ONNX (38 MB): se descargan con scripts/download_face_models.py
+mkd_crypt/models/
+
+# Datos locales de la aplicación (bóveda, bitácora, entregas)
+.mkd_crypt/
+
+# Archivos temporales de AI Studio
+.aistudio/
